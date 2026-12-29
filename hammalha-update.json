@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1E4A-VB9h2YlfYgTEfqvWGeTT2DsoIL8c&export=download&confirm=t",
-  "notes": "إصلاح فشل نهاية تنزيل إنستغرام وتيك توك: لا يُرمى ما نزل، دمج FFmpeg، حفظ الفيديو دون صوت عند تعذر الصوت مع تنبيه، استئناف حقيقي، رسائل خطأ بمرحلتها الحقيقية، وتنبيه تحديث متدرج الإلزامية.",
-  "releasedAt": 1798534058863,
-  "sha256": "7ad8f0564cbc64c9994c35eef1f5b3fad19f21c48c919ba230a2740126f0a1cf",
-  "sizeBytes": 55573403,
-  "versionCode": 9,
-  "versionName": "1.0.8"
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1UNU6sACfgYA5HQLGMS9QF65YvYd_gorl&export=download&confirm=t",
+  "notes": "إصلاحات إنستغرام وتيك توك: تنزيل من معلومات الجلب دون إعادة استخراج، فحص ترميز قبل الدمج، وحفظ الفيديو وحده عند فشل الدمج. وواجهة مطوّرة: شعار فيصل في الترويسة، أيقونات مرسومة، بلاطات جودة، شريط تقدم سائل، وقسم قص وGIF وترجمة قابل للطي.",
+  "releasedAt": 1798541491736,
+  "sha256": "7d6435dc9a91c3d8904b8d163aced3fa4780e2146ac3e0004a3322d3fa0be190",
+  "sizeBytes": 55700464,
+  "versionCode": 10,
+  "versionName": "1.0.9"
 }
