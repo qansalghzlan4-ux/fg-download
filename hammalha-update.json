@@ -1,8 +1,9 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1Z_dZGZHM5wd9s-zCCoXtUgPnLn2SpYoI&export=download&confirm=t",
-  "notes": "تنزيل في الخلفية بإشعار تقدم، قائمة انتظار واستئناف، سجل بمصغرات وفتح ومشاركة وحذف، فحص تحديث تلقائي، وضع ليلي، قص مقطع وGIF، وصف وترجمة، جودة افتراضية وواي فاي فقط وكشف تكرار، تنظيف مساحة، ولغة إنجليزية. للهواتف الحديثة أندرويد 8 فأحدث.",
-  "sha256": "6314fd4af07c55665f362515a6e14011a46129cb636e399a50233957ac6e72f6",
-  "sizeBytes": 55569307,
-  "versionCode": 8,
-  "versionName": "1.0.7"
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1E4A-VB9h2YlfYgTEfqvWGeTT2DsoIL8c&export=download&confirm=t",
+  "notes": "إصلاح فشل نهاية تنزيل إنستغرام وتيك توك: لا يُرمى ما نزل، دمج FFmpeg، حفظ الفيديو دون صوت عند تعذر الصوت مع تنبيه، استئناف حقيقي، رسائل خطأ بمرحلتها الحقيقية، وتنبيه تحديث متدرج الإلزامية.",
+  "releasedAt": 1798534058863,
+  "sha256": "7ad8f0564cbc64c9994c35eef1f5b3fad19f21c48c919ba230a2740126f0a1cf",
+  "sizeBytes": 55573403,
+  "versionCode": 9,
+  "versionName": "1.0.8"
 }
