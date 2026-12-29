@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1DqWwaTFyy1XGyRp0CMTzSaC9_eKEjZps&export=download&confirm=t",
-  "notes": "إنستغرام يُنزَّل مباشرة دون تسجيل دخول أو علامة مائية، مسار احتياطي لسناب Spotlight ورسائل خطأ أدق، وخيار «البحث عن تحديثات» في قسم المطور مع تنزيل التحديث وتثبيته من قسم السجل.",
-  "sha256": "02d77fcd5d0611f835627e4f54d730724f91713b610cdecfbc8650101102d37a",
-  "sizeBytes": 56880027,
-  "versionCode": 7,
-  "versionName": "1.0.6"
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1Z_dZGZHM5wd9s-zCCoXtUgPnLn2SpYoI&export=download&confirm=t",
+  "notes": "تنزيل في الخلفية بإشعار تقدم، قائمة انتظار واستئناف، سجل بمصغرات وفتح ومشاركة وحذف، فحص تحديث تلقائي، وضع ليلي، قص مقطع وGIF، وصف وترجمة، جودة افتراضية وواي فاي فقط وكشف تكرار، تنظيف مساحة، ولغة إنجليزية. للهواتف الحديثة أندرويد 8 فأحدث.",
+  "sha256": "6314fd4af07c55665f362515a6e14011a46129cb636e399a50233957ac6e72f6",
+  "sizeBytes": 55569307,
+  "versionCode": 8,
+  "versionName": "1.0.7"
 }
