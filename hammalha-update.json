@@ -1,9 +1,9 @@
 {
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1UNU6sACfgYA5HQLGMS9QF65YvYd_gorl&export=download&confirm=t",
-  "notes": "إصلاحات إنستغرام وتيك توك: تنزيل من معلومات الجلب دون إعادة استخراج، فحص ترميز قبل الدمج، وحفظ الفيديو وحده عند فشل الدمج. وواجهة مطوّرة: شعار فيصل في الترويسة، أيقونات مرسومة، بلاطات جودة، شريط تقدم سائل، وقسم قص وGIF وترجمة قابل للطي.",
-  "releasedAt": 1798541491736,
-  "sha256": "7d6435dc9a91c3d8904b8d163aced3fa4780e2146ac3e0004a3322d3fa0be190",
-  "sizeBytes": 55700464,
-  "versionCode": 10,
-  "versionName": "1.0.9"
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1cjwh3L0MYEQf2cSGQzrcyuVEtlwrbAz7&export=download&confirm=t",
+  "notes": "زر وضع ليلي/نهاري أعلى الترويسة، شعار المطور، مشاركة التطبيق وإبلاغ عن مشكلة وشاشة ترحيب، إصلاح كاش التحديثات، وتحديث مكتبات الأمان.",
+  "releasedAt": 1798605041535,
+  "sha256": "68ac72a5c8eee518a45bf8548340912fde46552aba00523624634c8ba592b9ba",
+  "sizeBytes": 56724636,
+  "versionCode": 11,
+  "versionName": "1.0.10"
 }
